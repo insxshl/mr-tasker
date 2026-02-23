@@ -7,6 +7,8 @@ I built this project as part of my MERN stack learning journey to understand com
 
 This system allows admins to assign tasks to employees and helps employees manage and track their task progress easily through a clean and interactive dashboard.
 
+## live demo:
+https://mr-tasker.vercel.app/
 
 ## 🌟 What This Project Can Do
 
